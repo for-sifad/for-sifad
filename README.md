@@ -28,16 +28,6 @@ coding,you'll find me diving into thoughtful articles or sharing insights online
 <br />
 <br />
 <br />
-<a href="https://ibb.co.com/JRWRdjmT">
-  <img
-    src="https://i.ibb.co.com/qMLMnY78/cover.jpg"
-    width="100%"
-    alt="My Mission"
-  />
-</a>
-<br />
-<br />
-<br />
 
 ## :chart_with_upwards_trend: MY IMPACTS_
 
