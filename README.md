@@ -7,6 +7,23 @@
 </a>
 
 ## :muscle: MY MISSION_
+<img align="right" src="https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif" width="230" />
+
+
+## 🚀 About Me
+
+  ```yaml
+ME:
+Im a passionate Full Stack Developer who loves turning ideas into real-world web
+apps.Teaching what I know feels just as exciting as building things. When I'm not
+coding,you'll find me diving into thoughtful articles or sharing insights online.
+
+<p>
+- 🔭 I’m a **Web developer** <br> 
+- ⚡ Love fact **I love to code** <br> 
+- 📫 Fun fact **I am so funny**
+ </p> 
+```
 
 <br />
 <br />
