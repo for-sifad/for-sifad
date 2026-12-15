@@ -24,8 +24,6 @@ coding, you'll find me diving into thoughtful articles or sharing insights onlin
 ```
 
 <br />
-<br />
-<br />
 
 ## :chart_with_upwards_trend: MY IMPACTS_
 
